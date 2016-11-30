@@ -105,6 +105,3 @@ Le programme fourni est divisé en 4 fichiers :
   a. Changer les valeurs des paramètres
   b. Dessiner plusieurs formes sur la même feuille en utilisant les fonctions : `droite(), rectangle(), cercle(), spirale(), fleur(), hypotrochoide(), coeur(), dessinerListe()`
 
-
-Informations relatives au projet : https://github.com/HE-Arc/drawbot 
-Contacts : gerald.huguenin@he-arc.ch et david.grunenwald@he-arc.ch 
